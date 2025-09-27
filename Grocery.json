@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Rice",
+        "category": "3",
+        "quantity": 5.0,
+        "price": 56.0
+    },
+    {
+        "name": "rice",
+        "category": "3",
+        "quantity": 5.0,
+        "price": 6.0
+    },
+    {
+        "name": "rice",
+        "category": "4",
+        "quantity": 4.0,
+        "price": 5.0
+    },
+    {
+        "name": "Onion",
+        "category": "Vegetable",
+        "quantity": 3.0,
+        "price": 50.0
+    },
+    {
+        "name": "Potato",
+        "category": "Vegetable",
+        "quantity": 5.0,
+        "price": 120.0
+    },
+    {
+        "name": "Green Chilli",
+        "category": "Vegetable",
+        "quantity": 45.0,
+        "price": 78.0
+    }
+]
