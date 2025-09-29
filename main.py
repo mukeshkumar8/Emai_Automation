@@ -32,7 +32,7 @@ def get_student(student_id: int):
             return student
     raise HTTPException(status_code=404, detail='student not found')
 
-
+#
 @app.post('/students', response_model=student)
 def create_student(student: student):
     students.append(student)
@@ -57,3 +57,11 @@ def delete_student(student_id: int):
                 return {'message': 'student deleted'}
 
     raise HTTPException(status_code=404, detail='student not found')
+
+
+
+
+
+
+
+

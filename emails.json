@@ -1,0 +1,14 @@
+[
+    {
+        "username": "mukesh",
+        "domain": "example.com"
+    },
+    {
+        "username": "test",
+        "domain": "gmail.com"
+    },
+    {
+        "username": "another",
+        "domain": "example.org"
+    }
+]
